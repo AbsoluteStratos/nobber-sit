@@ -1,21 +1,5 @@
 {
   "7d": {
-    "ohhnosHug": {
-      "megamitee": 1,
-      "tofuMatori": 1
-    },
-    "ohhnosPat": {
-      "ohhnoss": 22,
-      "IlaNovaStar": 2
-    },
-    "ohhnosSleep": {
-      "megamitee": 1,
-      "tofuMatori": 1
-    },
-    "ohhnosYay": {
-      "ohhnoss": 22,
-      "marvincraft1": 1
-    },
     "ohhnosHeart": {
       "tofuMatori": 1,
       "avidtrout": 1,
@@ -23,28 +7,42 @@
       "BudderZilla": 1,
       "SarcasticSa1nt": 1
     },
+    "ohhnosHug": {
+      "tofuMatori": 1
+    },
+    "ohhnosPat": {
+      "ohhnoss": 15,
+      "IlaNovaStar": 2
+    },
     "ohhnosPet": {
       "BeefedIt": 1,
       "SarcasticSa1nt": 1
+    },
+    "ohhnosYay": {
+      "ohhnoss": 15,
+      "marvincraft1": 1
+    },
+    "ohhnosSleep": {
+      "tofuMatori": 1
     }
   },
   "30d": {
-    "ohhnosPat": {
-      "ohhnoss": 66,
-      "IlaNovaStar": 2,
-      "radiodemon": 1
-    },
-    "ohhnosYay": {
-      "ohhnoss": 66,
-      "marvincraft1": 2,
-      "plamsa_pistolier": 1
-    },
     "ohhnosCry": {
       "Absolute_Stratos": 2
     },
     "ohhnosDead": {
       "Absolute_Stratos": 2,
       "megamitee": 1
+    },
+    "ohhnosPat": {
+      "ohhnoss": 60,
+      "IlaNovaStar": 2,
+      "radiodemon": 1
+    },
+    "ohhnosYay": {
+      "ohhnoss": 60,
+      "marvincraft1": 2,
+      "plamsa_pistolier": 1
     },
     "ohhnosHeart": {
       "marvincraft1": 1,
