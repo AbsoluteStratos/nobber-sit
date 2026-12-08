@@ -27,20 +27,12 @@
     }
   },
   "30d": {
-    "ohhnosDead": {
-      "megamitee": 1
-    },
-    "ohhnosGasp": {
-      "megamitee": 2,
-      "radiodemon": 1
-    },
     "ohhnosPat": {
-      "ohhnoss": 63,
-      "IlaNovaStar": 2,
-      "radiodemon": 1
+      "ohhnoss": 55,
+      "IlaNovaStar": 2
     },
     "ohhnosYay": {
-      "ohhnoss": 63,
+      "ohhnoss": 55,
       "plamsa_pistolier": 2,
       "marvincraft1": 1,
       "radiodemon": 1,
@@ -75,6 +67,10 @@
       "IlaNovaStar": 1,
       "BudderZilla": 1,
       "SarcasticSa1nt": 1
+    },
+    "ohhnosGasp": {
+      "radiodemon": 1,
+      "megamitee": 1
     }
   }
 }
