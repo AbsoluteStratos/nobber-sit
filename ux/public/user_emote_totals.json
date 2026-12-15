@@ -1,31 +1,8 @@
 {
   "7d": {
     "ohhnosGasp": {
-      "megamitee": 4,
+      "megamitee": 3,
       "radiodemon": 1
-    },
-    "ohhnosHug": {
-      "tofuMatori": 1
-    },
-    "ohhnosPat": {
-      "ohhnoss": 32,
-      "ShiroIBeni": 1
-    },
-    "ohhnosPet": {
-      "SarcasticSa1nt": 3,
-      "BudderZilla": 2,
-      "peepoangry": 1
-    },
-    "ohhnosSleep": {
-      "tofuMatori": 1,
-      "Absolute_Stratos": 1,
-      "SarcasticSa1nt": 1,
-      "megamitee": 1
-    },
-    "ohhnosYay": {
-      "ohhnoss": 32,
-      "megamitee": 2,
-      "plamsa_pistolier": 1
     },
     "ohhnosGive": {
       "megamitee": 1
@@ -33,8 +10,17 @@
     "ohhnosHeart": {
       "AknSirPie": 1
     },
+    "ohhnosPat": {
+      "ohhnoss": 24,
+      "ShiroIBeni": 1
+    },
     "ohhnosPeek": {
       "Absolute_Stratos": 1
+    },
+    "ohhnosPet": {
+      "SarcasticSa1nt": 2,
+      "BudderZilla": 1,
+      "peepoangry": 1
     },
     "ohhnosSit": {
       "megamitee": 4,
@@ -42,11 +28,18 @@
       "ShiroIBeni": 1,
       "Absolute_Stratos": 1
     },
+    "ohhnosYay": {
+      "ohhnoss": 24,
+      "megamitee": 2
+    },
     "ohhnosPats": {
       "ShiroIBeni": 1
     },
     "ohhnosSad": {
       "ShiroIBeni": 1
+    },
+    "ohhnosSleep": {
+      "megamitee": 1
     }
   },
   "30d": {
