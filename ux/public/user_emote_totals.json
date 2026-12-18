@@ -1,38 +1,43 @@
 {
   "7d": {
-    "ohhnosPat": {
-      "ohhnoss": 14,
-      "ShiroIBeni": 1
+    "ohhnosGasp": {
+      "megamitee": 3,
+      "radiodemon": 1
     },
-    "ohhnosPats": {
-      "ShiroIBeni": 1
+    "ohhnosPat": {
+      "ohhnoss": 13
     },
     "ohhnosPet": {
-      "SarcasticSa1nt": 2,
-      "peepoangry": 1
-    },
-    "ohhnosSad": {
-      "ShiroIBeni": 1
+      "peepoangry": 1,
+      "SarcasticSa1nt": 1
     },
     "ohhnosSit": {
       "megamitee": 3,
-      "ShiroIBeni": 1,
-      "Absolute_Stratos": 1
-    },
-    "ohhnosYay": {
-      "ohhnoss": 14,
-      "megamitee": 2
-    },
-    "ohhnosGasp": {
-      "megamitee": 3
+      "Absolute_Stratos": 2
     },
     "ohhnosSleep": {
       "megamitee": 1
+    },
+    "ohhnosYay": {
+      "ohhnoss": 13,
+      "megamitee": 2
+    },
+    "ohhnosAaa": {
+      "Phat_Sparx": 1
+    },
+    "ohhnosCry": {
+      "Phat_Sparx": 1
+    },
+    "ohhnosDead": {
+      "Phat_Sparx": 2
+    },
+    "ohhnosHeart": {
+      "ShortKeikiKun": 4
     }
   },
   "30d": {
     "ohhnosPat": {
-      "ohhnoss": 70,
+      "ohhnoss": 77,
       "IlaNovaStar": 2,
       "ShiroIBeni": 1
     },
@@ -44,7 +49,7 @@
       "peepoangry": 1
     },
     "ohhnosYay": {
-      "ohhnoss": 70,
+      "ohhnoss": 77,
       "megamitee": 2,
       "marvincraft1": 1,
       "radiodemon": 1,
@@ -62,6 +67,7 @@
       "SarcasticSa1nt": 1
     },
     "ohhnosHeart": {
+      "ShortKeikiKun": 4,
       "tofuMatori": 1,
       "avidtrout": 1,
       "IlaNovaStar": 1,
@@ -71,7 +77,7 @@
     },
     "ohhnosGasp": {
       "megamitee": 4,
-      "radiodemon": 2
+      "radiodemon": 3
     },
     "ohhnosGive": {
       "megamitee": 1
@@ -81,15 +87,24 @@
     },
     "ohhnosSit": {
       "megamitee": 4,
+      "Absolute_Stratos": 3,
       "ohhnoss": 1,
-      "ShiroIBeni": 1,
-      "Absolute_Stratos": 1
+      "ShiroIBeni": 1
     },
     "ohhnosPats": {
       "ShiroIBeni": 1
     },
     "ohhnosSad": {
       "ShiroIBeni": 1
+    },
+    "ohhnosAaa": {
+      "Phat_Sparx": 1
+    },
+    "ohhnosCry": {
+      "Phat_Sparx": 1
+    },
+    "ohhnosDead": {
+      "Phat_Sparx": 2
     }
   }
 }
