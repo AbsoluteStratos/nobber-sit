@@ -1,27 +1,5 @@
 {
   "7d": {
-    "ohhnosGasp": {
-      "megamitee": 3,
-      "radiodemon": 1
-    },
-    "ohhnosPat": {
-      "ohhnoss": 13
-    },
-    "ohhnosPet": {
-      "peepoangry": 1,
-      "SarcasticSa1nt": 1
-    },
-    "ohhnosSit": {
-      "megamitee": 3,
-      "Absolute_Stratos": 2
-    },
-    "ohhnosSleep": {
-      "megamitee": 1
-    },
-    "ohhnosYay": {
-      "ohhnoss": 13,
-      "megamitee": 2
-    },
     "ohhnosAaa": {
       "Phat_Sparx": 1
     },
@@ -31,8 +9,20 @@
     "ohhnosDead": {
       "Phat_Sparx": 2
     },
+    "ohhnosGasp": {
+      "radiodemon": 1
+    },
     "ohhnosHeart": {
       "ShortKeikiKun": 4
+    },
+    "ohhnosPat": {
+      "ohhnoss": 7
+    },
+    "ohhnosSit": {
+      "Absolute_Stratos": 2
+    },
+    "ohhnosYay": {
+      "ohhnoss": 7
     }
   },
   "30d": {
