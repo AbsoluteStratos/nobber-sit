@@ -1,34 +1,16 @@
 {
   "7d": {
-    "ohhnosAaa": {
-      "Phat_Sparx": 1
-    },
-    "ohhnosCry": {
-      "Phat_Sparx": 1
-    },
-    "ohhnosDead": {
-      "Phat_Sparx": 2
-    },
     "ohhnosGasp": {
-      "radiodemon": 2,
+      "radiodemon": 1,
       "megamitee": 1
     },
     "ohhnosHeart": {
-      "ShortKeikiKun": 4,
       "tofuMatori": 2,
       "avidtrout": 1,
       "SarcasticSa1nt": 1
     },
     "ohhnosPat": {
-      "ohhnoss": 18
-    },
-    "ohhnosSit": {
-      "Absolute_Stratos": 2
-    },
-    "ohhnosYay": {
-      "ohhnoss": 18,
-      "avidtrout": 1,
-      "BudderZilla": 1
+      "ohhnoss": 11
     },
     "ohhnosPet": {
       "SarcasticSa1nt": 1
@@ -38,6 +20,11 @@
     },
     "ohhnosSleep": {
       "SarcasticSa1nt": 1
+    },
+    "ohhnosYay": {
+      "ohhnoss": 11,
+      "avidtrout": 1,
+      "BudderZilla": 1
     }
   },
   "30d": {
