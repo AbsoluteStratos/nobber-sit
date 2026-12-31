@@ -1,44 +1,36 @@
 {
   "7d": {
     "ohhnosGasp": {
-      "radiodemon": 4,
-      "megamitee": 2
-    },
-    "ohhnosHeart": {
-      "avidtrout": 4,
-      "tofuMatori": 2,
-      "SarcasticSa1nt": 1
+      "radiodemon": 3,
+      "megamitee": 1
     },
     "ohhnosPat": {
-      "ohhnoss": 35,
+      "ohhnoss": 24,
       "SarcasticSa1nt": 1,
       "IlaNovaStar": 1
     },
-    "ohhnosPet": {
-      "SarcasticSa1nt": 1,
-      "IG_Antagonist": 1
-    },
-    "ohhnosSad": {
-      "radiodemon": 1,
-      "megamitee": 1
-    },
-    "ohhnosSleep": {
-      "SarcasticSa1nt": 1
-    },
     "ohhnosYay": {
-      "ohhnoss": 35,
-      "BudderZilla": 2,
+      "ohhnoss": 24,
       "megamitee": 2,
-      "avidtrout": 1
+      "BudderZilla": 1
     },
     "ohhnosGun": {
       "SarcasticSa1nt": 1
+    },
+    "ohhnosHeart": {
+      "avidtrout": 3
     },
     "ohhnosHug": {
       "radiodemon": 1
     },
     "ohhnosPats": {
       "SarcasticSa1nt": 1
+    },
+    "ohhnosPet": {
+      "IG_Antagonist": 1
+    },
+    "ohhnosSad": {
+      "megamitee": 1
     },
     "ohhnosSit": {
       "megamitee": 1
